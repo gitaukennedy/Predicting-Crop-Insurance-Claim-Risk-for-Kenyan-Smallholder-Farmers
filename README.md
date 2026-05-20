@@ -1,1 +1,28 @@
 # Predicting-Crop-Insurance-Claim-Risk-for-Kenyan-Smallholder-Farmers
+## Underwriting Committee Memo
+
+**To:** Executive Risk & Underwriting Committee  
+**From:** Lead Actuarial Risk Architect  
+**Date:** May 19, 2026  
+**DATASCIENCTIST:** Kennedy GITAU
+**Subject:** Transitioning from Blanket Regional Policy Rates to Farm-Level Risk Underwriting  
+
+### Executive Summary
+Our legacy framework of pricing agricultural policies based on coarse county averages leaves our portfolio exposed to adverse selection and unhedged weather shocks. By introducing this farm-level predictive risk engine, we can cleanly separate low-risk and high-risk accounts within counties, protecting our capitalization margins while maintaining competitive pricing out in the field.
+
+### Operational Prioritizations
+Using a standardized baseline claim liability framework of KSh 50,000 per claim, our model has quantified and ranked our total regional financial risk exposures. The underwriting team should immediately focus audits on our top three exposure vectors:
+1. **Nakuru County:** Total Portfolio Risk Exposure of KSh 8.75M (Mean Risk: 22.85%)
+2. **Uasin Gishu County:** Total Portfolio Risk Exposure of KSh 7.16M (Mean Risk: 23.82%)
+3. **Meru County:** Total Portfolio Risk Exposure of KSh 6.08M (Mean Risk: 21.20%)
+
+### Core Risk Architecture Drivers
+Our machine learning pipeline isolated three key parameters driving risk predictability across the portfolio:
+* **Rainfall Volatility:** Deviations outside historical norms represent the largest driver of claim volume.
+* **Claims History:** Farmers with a claim history over the last 3 years show double the return claim frequency.
+* **Soil Profile Quality:** Low soil performance ratings significantly decrease crop stress tolerance, turning moderate weather changes into major crop loss events.
+
+### Recommended Portfolio Actions
+* **Implement Dynamic Surcharges:** Add custom premium modifiers for individual accounts showing historic multi-claim profiles and poor soil quality scores, rather than applying general rate hikes to entire counties.a
+* **Target Audits Strategy:** Deploy field teams directly to high-risk clusters within Nakuru and Uasin Gishu to run site checks before policy renewals.
+* **Launch Mitigation Incentives:** Provide targeted rate discounts to farmers who utilize soil enhancements or approved irrigation infrastructure to actively steer the risk profile of our portfolio downward.
