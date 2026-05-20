@@ -4,7 +4,8 @@
 **To:** Executive Risk & Underwriting Committee  
 **From:** Lead Actuarial Risk Architect  
 **Date:** May 19, 2026  
-**DATASCIENCTIST:** Kennedy GITAU
+**DATASCIENCTIST:** KENNEDY GITAU NGIGI
+
 
 **Subject:** Transitioning from Blanket Regional Policy Rates to Farm-Level Risk Underwriting  
 
